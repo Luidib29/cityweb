@@ -1,6 +1,6 @@
-# City Web — Siti web per attività locali
+# City Web — Siti web per attività in tutta Italia
 
-City Web crea siti web semplici ed eleganti per piccole attività di **Barcellona Pozzo di Gotto** e **Messina** che non hanno ancora un sito: servizi, prezzi, orari, foto, prenotazioni e contatti in un'unica pagina, pronta da condividere su WhatsApp, Instagram e Facebook.
+City Web crea siti web semplici ed eleganti per piccole attività in **tutta Italia** che non hanno ancora un sito: servizi, prezzi, orari, foto, prenotazioni e contatti in un'unica pagina, pronta da condividere su WhatsApp, Instagram e Facebook. Ogni sito è creato con **intelligenza artificiale** e revisionato da un **programmatore umano**: veloce, curato e a prezzo onesto.
 
 ## Cosa comprende la pagina
 
@@ -22,5 +22,5 @@ City Web crea siti web semplici ed eleganti per piccole attività di **Barcellon
 
 ## Contatti
 
-City Web — siti web per attività locali di Barcellona Pozzo di Gotto e Messina.
+City Web — siti web per attività in tutta Italia, creati con intelligenza artificiale e revisionati da un programmatore umano.
 Scrivici per la prima bozza gratuita della tua pagina.
