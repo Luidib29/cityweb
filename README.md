@@ -12,6 +12,7 @@ City Web crea siti web semplici ed eleganti per piccole attività di **Barcellon
 ## Demo
 
 - **Salone di parrucchieri** — `demo-parrucchiere.html`: servizi, listino, galleria e prenotazione interattiva (dati di esempio da personalizzare)
+- **Pizzeria, panineria e ristorante** — `demo-pizzeria.html`: menu con prezzi (pizze, panini, piatti), orari e prenotazione tavolo (dati di esempio da personalizzare)
 
 ## Come funziona
 

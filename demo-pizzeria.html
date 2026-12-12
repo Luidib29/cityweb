@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria Demo — Menu e prenotazioni | City Web</title>
+<meta name="description" content="Pagina demo City Web per pizzerie, paninerie e ristoranti: menu con prezzi, orari, prenotazione tavolo e contatti.">
+<style>
+  :root{--crema:#faf3e7;--rosso:#b3392e;--verde:#3e6b3a;--testo:#2b2118;--grigio:#6f6152;--carta:#ffffff;--bordo:#e7dcc8}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--crema);color:var(--testo);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{padding:20px 0;border-bottom:2px solid var(--bordo);display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:22px;letter-spacing:2px;color:var(--rosso)}
+  nav a{color:var(--grigio);text-decoration:none;margin-left:16px;font-size:15px}
+  .hero{padding:64px 0 44px;text-align:center}
+  .kicker{color:var(--verde);letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+  h1{font-size:44px;line-height:1.15;margin-bottom:16px}
+  h1 em{color:var(--rosso);font-style:normal}
+  .hero p{color:var(--grigio);max-width:600px;margin:0 auto 26px;font-size:18px}
+  .btn{display:inline-block;background:var(--rosso);color:#fff;padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:bold;border:none;font-size:16px;cursor:pointer;font-family:inherit}
+  .btn.alt{background:transparent;color:var(--verde);border:2px solid var(--verde);margin-left:10px}
+  section{padding:44px 0;border-top:2px solid var(--bordo)}
+  h2{font-size:28px;color:var(--rosso);margin-bottom:8px}
+  h3{font-size:20px;color:var(--verde);margin:26px 0 10px}
+  .sottotitolo{color:var(--grigio);margin-bottom:18px}
+  .piatti{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .piatto{background:var(--carta);border:1px solid var(--bordo);box-shadow:0 2px 8px rgba(43,33,24,.06);border-radius:14px;padding:18px}
+  .piatto .testa{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .piatto h4{font-size:18px}
+  .piatto .prezzo{color:var(--rosso);font-size:19px;white-space:nowrap}
+  .piatto p{color:var(--grigio);font-size:14px;margin-top:4px}
+  .tag{display:inline-block;background:var(--rosso);color:#fff;font-size:11px;padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
+  form{display:grid;gap:12px;max-width:520px}
+  label{font-size:14px;color:var(--grigio)}
+  input,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--bordo);background:var(--carta);color:var(--testo);font-size:16px;font-family:inherit}
+  #riepilogo{display:none;background:var(--carta);border:2px solid var(--verde);border-radius:14px;padding:18px;margin-top:16px}
+  ul{list-style:none}
+  ul li{padding:9px 0;border-bottom:1px solid var(--bordo);color:var(--grigio);display:flex;justify-content:space-between}
+  ul li strong{color:var(--testo)}
+  footer{padding:32px 0 42px;text-align:center;color:var(--grigio);font-size:14px;border-top:2px solid var(--bordo)}
+  .nota{font-size:13px;color:#8a7c66;margin-top:10px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="logo">PIZZERIA DEMO</div>
+  <nav><a href="#menu">Menu</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="kicker">Pizzeria · Panineria · Ristorante — Demo City Web</div>
+    <h1>Il gusto di casa, <em>ogni sera</em></h1>
+    <p>Pizze cotte nel forno a legna, panini farciti al momento e piatti della tradizione. Guarda il menu e prenota il tuo tavolo online.</p>
+    <a class="btn" href="#prenota">Prenota un tavolo</a>
+    <a class="btn alt" href="#menu">Guarda il menu</a>
+  </div>
+
+  <section id="menu">
+    <h2>Il nostro menu</h2>
+    <p class="sottotitolo">Prezzi di esempio della demo: nella pagina vera inseriamo il menu reale della tua attività.</p>
+
+    <h3>Pizze</h3>
+    <div class="piatti">
+      <div class="piatto"><div class="testa"><h4>Margherita</h4><span class="prezzo">6,00 €</span></div><p>Pomodoro, mozzarella fior di latte, basilico fresco.</p></div>
+      <div class="piatto"><div class="testa"><h4>Diavola<span class="tag">Piccante</span></h4><span class="prezzo">8,50 €</span></div><p>Pomodoro, mozzarella, salame piccante, olio al peperoncino.</p></div>
+      <div class="piatto"><div class="testa"><h4>Capricciosa</h4><span class="prezzo">9,00 €</span></div><p>Pomodoro, mozzarella, prosciutto cotto, funghi, carciofini, olive.</p></div>
+      <div class="piatto"><div class="testa"><h4>Quattro Formaggi</h4><span class="prezzo">9,50 €</span></div><p>Mozzarella, gorgonzola, parmigiano, provola affumicata.</p></div>
+    </div>
+
+    <h3>Panini</h3>
+    <div class="piatti">
+      <div class="piatto"><div class="testa"><h4>Classico</h4><span class="prezzo">5,50 €</span></div><p>Prosciutto cotto, mozzarella, pomodoro, lattuga, maionese.</p></div>
+      <div class="piatto"><div class="testa"><h4>Siciliano</h4><span class="prezzo">6,50 €</span></div><p>Melanzane grigliate, ricotta salata, pomodoro, basilico.</p></div>
+      <div class="piatto"><div class="testa"><h4>Del Contadino</h4><span class="prezzo">6,00 €</span></div><p>Salame, formaggio stagionato, rucola, olio extravergine.</p></div>
+    </div>
+
+    <h3>Dal ristorante</h3>
+    <div class="piatti">
+      <div class="piatto"><div class="testa"><h4>Pasta alla Norma</h4><span class="prezzo">10,00 €</span></div><p>Pomodoro, melanzane fritte, ricotta salata, basilico.</p></div>
+      <div class="piatto"><div class="testa"><h4>Grigliata mista</h4><span class="prezzo">16,00 €</span></div><p>Carni alla brace con contorno di stagione.</p></div>
+      <div class="piatto"><div class="testa"><h4>Tiramisù della casa</h4><span class="prezzo">5,00 €</span></div><p>Il nostro dolce classico, fatto ogni giorno.</p></div>
+    </div>
+  </section>
+
+  <section id="prenota">
+    <h2>Prenota un tavolo</h2>
+    <form id="form-prenota">
+      <div><label for="nome">Il tuo nome</label><input id="nome" type="text" placeholder="Es. Giuseppe" required></div>
+      <div><label for="persone">Quante persone?</label>
+        <select id="persone"><option>2 persone</option><option>3 persone</option><option>4 persone</option><option>5 persone</option><option>6 o più persone</option></select></div>
+      <div><label for="giorno">Giorno</label><input id="giorno" type="date" required></div>
+      <div><label for="ora">Ora</label>
+        <select id="ora"><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option></select></div>
+      <button class="btn" type="submit">Conferma prenotazione</button>
+    </form>
+    <div id="riepilogo"></div>
+    <p class="nota">Demo: nella pagina vera la richiesta arriva al locale, che conferma la prenotazione.</p>
+  </section>
+
+  <section>
+    <h2>Orari</h2>
+    <ul>
+      <li><span>Martedì – Domenica</span><strong>18:30 – 23:30</strong></li>
+      <li><span>Lunedì</span><strong>Chiuso</strong></li>
+      <li><span>Asporto e domicilio</span><strong>Dalle 18:30</strong></li>
+    </ul>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <ul>
+      <li><span>Telefono e WhatsApp</span><strong>090 000 0000</strong></li>
+      <li><span>Indirizzo</span><strong>Via Esempio 2, Barcellona Pozzo di Gotto</strong></li>
+    </ul>
+  </section>
+</div>
+
+<footer>Pagina demo creata da City Web · I dati sono esempi da personalizzare con la tua attività</footer>
+
+<script>
+document.getElementById('form-prenota').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value;
+  var persone=document.getElementById('persone').value;
+  var giorno=document.getElementById('giorno').value;
+  var ora=document.getElementById('ora').value;
+  var r=document.getElementById('riepilogo');
+  r.style.display='block';
+  r.innerHTML='<strong>Grazie, '+nome+'!</strong><br>Tavolo per <strong>'+persone+'</strong> il <strong>'+giorno+'</strong> alle <strong>'+ora+'</strong>.<br>Il locale ti confermerà la prenotazione al più presto.';
+});
+</script>
+</body>
+</html>
