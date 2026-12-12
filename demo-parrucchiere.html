@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salone Demo — Parrucchieri | City Web</title>
+<meta name="description" content="Pagina demo City Web per un salone di parrucchieri: servizi, prezzi, orari e prenotazione online.">
+<style>
+  :root{--nero:#0b0b0d;--oro:#c9a24b;--oro-chiaro:#e8cf8f;--bianco:#f7f4ec;--grigio:#b9b4a8}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--nero);color:var(--bianco);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{padding:20px 0;border-bottom:1px solid #2a2a2e;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:22px;letter-spacing:2px;color:var(--oro-chiaro)}
+  nav a{color:var(--grigio);text-decoration:none;margin-left:16px;font-size:15px}
+  .hero{padding:64px 0 44px;text-align:center}
+  .kicker{color:var(--oro);letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+  h1{font-size:44px;line-height:1.15;margin-bottom:16px}
+  h1 em{color:var(--oro-chiaro);font-style:normal}
+  .hero p{color:var(--grigio);max-width:600px;margin:0 auto 26px;font-size:18px}
+  .btn{display:inline-block;background:var(--oro);color:#141310;padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:bold;border:none;font-size:16px;cursor:pointer;font-family:inherit}
+  section{padding:44px 0;border-top:1px solid #2a2a2e}
+  h2{font-size:28px;color:var(--oro-chiaro);margin-bottom:20px}
+  .servizi{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .servizio{background:#141417;border:1px solid #2a2a2e;border-radius:14px;padding:20px}
+  .servizio h3{font-size:19px;margin-bottom:6px}
+  .servizio .prezzo{color:var(--oro-chiaro);font-size:22px}
+  .servizio p{color:var(--grigio);font-size:14px}
+  .galleria{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .look{height:180px;border-radius:14px;display:flex;align-items:flex-end;padding:14px;color:#141310;font-weight:bold}
+  .l1{background:linear-gradient(135deg,#e8cf8f,#c9a24b)}
+  .l2{background:linear-gradient(135deg,#d8b4a0,#a9745b);color:#fff}
+  .l3{background:linear-gradient(135deg,#3a3a40,#17171b);color:var(--oro-chiaro)}
+  form{display:grid;gap:12px;max-width:520px}
+  label{font-size:14px;color:var(--grigio)}
+  input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #333338;background:#141417;color:var(--bianco);font-size:16px;font-family:inherit}
+  #riepilogo{display:none;background:#141417;border:1px solid var(--oro);border-radius:14px;padding:18px;margin-top:16px}
+  ul{list-style:none}
+  ul li{padding:9px 0;border-bottom:1px solid #232327;color:var(--grigio);display:flex;justify-content:space-between}
+  ul li strong{color:var(--bianco)}
+  footer{padding:32px 0 42px;text-align:center;color:var(--grigio);font-size:14px;border-top:1px solid #2a2a2e}
+  .nota{font-size:13px;color:#8a8578;margin-top:10px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="logo">SALONE DEMO</div>
+  <nav><a href="#servizi">Servizi</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="kicker">Salone di bellezza · Demo City Web</div>
+    <h1>Il tuo stile, <em>curato nei dettagli</em></h1>
+    <p>Taglio, colore e trattamenti in un ambiente accogliente. Prenota il tuo appuntamento online in meno di un minuto.</p>
+    <a class="btn" href="#prenota">Prenota ora</a>
+  </div>
+
+  <section id="servizi">
+    <h2>Servizi e prezzi</h2>
+    <div class="servizi">
+      <div class="servizio"><h3>Taglio donna</h3><div class="prezzo">da 25 €</div><p>Consulenza, shampoo, taglio e piega.</p></div>
+      <div class="servizio"><h3>Colore</h3><div class="prezzo">da 40 €</div><p>Colore completo o ricrescita, con trattamento finale.</p></div>
+      <div class="servizio"><h3>Balayage</h3><div class="prezzo">da 70 €</div><p>Schiariture naturali effetto sole, tonalizzazione inclusa.</p></div>
+      <div class="servizio"><h3>Trattamento ricostruttore</h3><div class="prezzo">da 30 €</div><p>Per capelli danneggiati: nutrimento e lucentezza.</p></div>
+      <div class="servizio"><h3>Piega</h3><div class="prezzo">da 15 €</div><p>Piega liscia o mossa, per ogni occasione.</p></div>
+      <div class="servizio"><h3>Acconciatura evento</h3><div class="prezzo">da 45 €</div><p>Raccolti e onde per cerimonie e serate speciali.</p></div>
+    </div>
+    <p class="nota">Prezzi di esempio della demo: nella pagina vera inseriamo i prezzi reali del tuo salone.</p>
+  </section>
+
+  <section>
+    <h2>I nostri look</h2>
+    <div class="galleria">
+      <div class="look l1">Balayage naturale</div>
+      <div class="look l2">Colore caldo</div>
+      <div class="look l3">Taglio moderno</div>
+    </div>
+  </section>
+
+  <section id="prenota">
+    <h2>Prenota un appuntamento</h2>
+    <form id="form-prenota">
+      <div><label for="nome">Il tuo nome</label><input id="nome" type="text" placeholder="Es. Maria" required></div>
+      <div><label for="servizio">Servizio</label>
+        <select id="servizio">
+          <option>Taglio donna</option><option>Colore</option><option>Balayage</option>
+          <option>Trattamento ricostruttore</option><option>Piega</option><option>Acconciatura evento</option>
+        </select></div>
+      <div><label for="giorno">Giorno</label><input id="giorno" type="date" required></div>
+      <div><label for="ora">Ora</label>
+        <select id="ora"><option>09:00</option><option>10:30</option><option>12:00</option><option>15:00</option><option>16:30</option><option>18:00</option></select></div>
+      <button class="btn" type="submit">Conferma prenotazione</button>
+    </form>
+    <div id="riepilogo"></div>
+    <p class="nota">Demo: nella pagina vera la richiesta arriva al salone, che conferma l'appuntamento.</p>
+  </section>
+
+  <section>
+    <h2>Orari</h2>
+    <ul>
+      <li><span>Martedì – Venerdì</span><strong>09:00 – 19:00</strong></li>
+      <li><span>Sabato</span><strong>09:00 – 18:00</strong></li>
+      <li><span>Domenica e Lunedì</span><strong>Chiuso</strong></li>
+    </ul>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <ul>
+      <li><span>Telefono</span><strong>090 000 0000</strong></li>
+      <li><span>Indirizzo</span><strong>Via Esempio 1, Barcellona Pozzo di Gotto</strong></li>
+    </ul>
+  </section>
+</div>
+
+<footer>Pagina demo creata da City Web · I dati sono esempi da personalizzare con la tua attività</footer>
+
+<script>
+document.getElementById('form-prenota').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value;
+  var servizio=document.getElementById('servizio').value;
+  var giorno=document.getElementById('giorno').value;
+  var ora=document.getElementById('ora').value;
+  var r=document.getElementById('riepilogo');
+  r.style.display='block';
+  r.innerHTML='<strong>Grazie, '+nome+'!</strong><br>Hai richiesto: <strong>'+servizio+'</strong> il <strong>'+giorno+'</strong> alle <strong>'+ora+'</strong>.<br>Il salone ti confermerà l\'appuntamento al più presto.';
+});
+</script>
+</body>
+</html>
