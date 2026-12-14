@@ -40,6 +40,19 @@
   ul li strong{color:var(--testo)}
   footer{padding:32px 0 42px;text-align:center;color:var(--grigio);font-size:14px;border-top:2px solid var(--bordo)}
   .nota{font-size:13px;color:#8a7c66;margin-top:10px}
+  .logo{white-space:nowrap}
+  @media (max-width:560px){
+    header{flex-direction:column;gap:10px;padding:16px 0}
+    .logo{font-size:19px;letter-spacing:1.5px}
+    nav{display:flex;gap:20px}
+    nav a{margin-left:0;font-size:14px}
+    .hero{padding:44px 0 32px}
+    h1{font-size:34px}
+    .hero p{font-size:16px}
+    .btn.alt{margin-left:0;margin-top:10px}
+    ul li{gap:16px}
+    ul li strong{text-align:right}
+  }
 </style>
 </head>
 <body>
