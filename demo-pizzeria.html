@@ -4,11 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pizzeria Demo — Menu e prenotazioni | City Web</title>
-<link rel="icon" type="image/svg+xml" href="favicon-pizzeria.svg">
-<link rel="icon" type="image/png" sizes="48x48" href="favicon-pizzeria-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-pizzeria-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="favicon-pizzeria-180.png">
-<meta name="theme-color" content="#b3392e">
 <meta name="description" content="Pagina demo City Web per pizzerie, paninerie e ristoranti: menu con prezzi, orari, prenotazione tavolo e contatti.">
 <style>
   :root{--crema:#faf3e7;--rosso:#b3392e;--verde:#3e6b3a;--testo:#2b2118;--grigio:#6f6152;--carta:#ffffff;--bordo:#e7dcc8}
@@ -45,19 +40,16 @@
   ul li strong{color:var(--testo)}
   footer{padding:32px 0 42px;text-align:center;color:var(--grigio);font-size:14px;border-top:2px solid var(--bordo)}
   .nota{font-size:13px;color:#8a7c66;margin-top:10px}
-  .logo{white-space:nowrap}
-  @media (max-width:560px){
-    header{flex-direction:column;gap:10px;padding:16px 0}
-    .logo{font-size:19px;letter-spacing:1.5px}
-    nav{display:flex;gap:20px}
-    nav a{margin-left:0;font-size:14px}
-    .hero{padding:44px 0 32px}
-    h1{font-size:34px}
-    .hero p{font-size:16px}
-    .btn.alt{margin-left:0;margin-top:10px}
-    ul li{gap:16px}
-    ul li strong{text-align:right}
-  }
+  .azioni{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+  .btn.wa{background:#25d366;color:#10351f}
+  .btn.call{background:var(--verde);color:#fff}
+  body{padding-bottom:76px}
+  .barra{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--bordo);display:flex;gap:8px;padding:10px 12px;z-index:10}
+  .barra a{flex:1;text-align:center;text-decoration:none;font-weight:bold;font-size:15px;padding:12px 6px;border-radius:999px}
+  .barra .b-call{background:var(--verde);color:#fff}
+  .barra .b-wa{background:#25d366;color:#10351f}
+  .barra .b-menu{background:var(--crema);color:var(--rosso);border:2px solid var(--rosso)}
+  @media (min-width:760px){.barra{max-width:880px;margin:0 auto;border-left:2px solid var(--bordo);border-right:2px solid var(--bordo)}}
 </style>
 </head>
 <body>
@@ -69,10 +61,14 @@
 <div class="wrap">
   <div class="hero">
     <div class="kicker">Pizzeria · Panineria · Ristorante — Demo City Web</div>
-    <h1>Il gusto di casa, <em>ogni sera</em></h1>
-    <p>Pizze cotte nel forno a legna, panini farciti al momento e piatti della tradizione. Guarda il menu e prenota il tuo tavolo online.</p>
-    <a class="btn" href="#prenota">Prenota un tavolo</a>
-    <a class="btn alt" href="#menu">Guarda il menu</a>
+    <h1>Il gusto di casa, <em>ogni giorno</em></h1>
+    <p>Panini farciti al momento, pizze cotte nel forno a legna e piatti della tradizione. Guarda il menu, chiama o ordina su WhatsApp in pochi secondi.</p>
+    <div class="azioni">
+      <a class="btn call" href="tel:+390900000000">Chiama ora</a>
+      <a class="btn wa" href="https://wa.me/390900000000?text=Ciao%2C%20vorrei%20ordinare" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn alt" href="#menu">Guarda il menu</a>
+    </div>
+    <p class="nota">Demo: nella pagina vera i pulsanti chiamano e scrivono al numero della tua attività.</p>
   </div>
 
   <section id="menu">
@@ -103,27 +99,30 @@
   </section>
 
   <section id="prenota">
-    <h2>Prenota un tavolo</h2>
+    <h2>Prenota o ordina</h2>
     <form id="form-prenota">
       <div><label for="nome">Il tuo nome</label><input id="nome" type="text" placeholder="Es. Giuseppe" required></div>
-      <div><label for="persone">Quante persone?</label>
-        <select id="persone"><option>2 persone</option><option>3 persone</option><option>4 persone</option><option>5 persone</option><option>6 o più persone</option></select></div>
+      <div><label for="tipo">Cosa vuoi fare?</label>
+        <select id="tipo"><option>Ordino asporto</option><option>Prenoto un tavolo</option><option>Ordino a domicilio</option></select></div>
+      <div><label for="persone">Per quante persone?</label>
+        <select id="persone"><option>1 persona</option><option>2 persone</option><option>3 persone</option><option>4 persone</option><option>5 persone</option><option>6 o più persone</option></select></div>
       <div><label for="giorno">Giorno</label><input id="giorno" type="date" required></div>
       <div><label for="ora">Ora</label>
-        <select id="ora"><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option></select></div>
-      <button class="btn" type="submit">Conferma prenotazione</button>
+        <select id="ora"><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></div>
+      <button class="btn" type="submit">Invia richiesta</button>
     </form>
     <div id="riepilogo"></div>
-    <p class="nota">Demo: nella pagina vera la richiesta arriva al locale, che conferma la prenotazione.</p>
+    <p class="nota">Demo: nella pagina vera la richiesta arriva al locale, che conferma l'ordine o la prenotazione.</p>
   </section>
 
   <section>
     <h2>Orari</h2>
     <ul>
-      <li><span>Martedì – Domenica</span><strong>18:30 – 23:30</strong></li>
-      <li><span>Lunedì</span><strong>Chiuso</strong></li>
-      <li><span>Asporto e domicilio</span><strong>Dalle 18:30</strong></li>
+      <li><span>Lunedì – Sabato</span><strong>7:00 – 22:00</strong></li>
+      <li><span>Domenica</span><strong>Chiuso</strong></li>
+      <li><span>Asporto e domicilio</span><strong>Pranzo e cena</strong></li>
     </ul>
+    <p class="nota">Orari di esempio della demo: nella pagina vera mettiamo i tuoi orari veri.</p>
   </section>
 
   <section id="contatti">
@@ -137,6 +136,12 @@
 
 <footer>Pagina demo creata da City Web · I dati sono esempi da personalizzare con la tua attività</footer>
 
+<nav class="barra" aria-label="Azioni rapide">
+  <a class="b-call" href="tel:+390900000000">Chiama</a>
+  <a class="b-wa" href="https://wa.me/390900000000?text=Ciao%2C%20vorrei%20ordinare" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="b-menu" href="#menu">Menu</a>
+</nav>
+
 <script>
 document.getElementById('form-prenota').addEventListener('submit', function(e){
   e.preventDefault();
@@ -146,7 +151,8 @@ document.getElementById('form-prenota').addEventListener('submit', function(e){
   var ora=document.getElementById('ora').value;
   var r=document.getElementById('riepilogo');
   r.style.display='block';
-  r.innerHTML='<strong>Grazie, '+nome+'!</strong><br>Tavolo per <strong>'+persone+'</strong> il <strong>'+giorno+'</strong> alle <strong>'+ora+'</strong>.<br>Il locale ti confermerà la prenotazione al più presto.';
+  var tipo=document.getElementById('tipo').value;
+  r.innerHTML='<strong>Grazie, '+nome+'!</strong><br>'+tipo+' per <strong>'+persone+'</strong> il <strong>'+giorno+'</strong> alle <strong>'+ora+'</strong>.<br>Il locale ti confermerà al più presto.';
 });
 </script>
 </body>
